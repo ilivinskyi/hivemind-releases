@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.11</title>
+      <pubDate>Tue, 01 Dec 2026 18:35:08 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.2.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Track local changes across open projects: Push (1) .. Push (99+) stays disabled when clean and opens a Push Review sheet with Contents and Diff views before pushing.</li><li>Interactive Merge Conflict Editor: settle sync conflicts block by block (Resolve Blocks) or in a full-text Merge Editor, alongside Keep Both, Use Mine and Use Remote.</li><li>Fix Markdown viewer height calculation when inline code wraps in narrow windows so long notes never overlap the Links and Backlinks footer.</li><li>Protect unsaved editor drafts when quitting (⌘Q), switching projects or branches, or restoring note history.</li><li>Harden multi-project path isolation, api-token file permissions (0600), SSRF and URL scheme checks, and SHA-256 verification of the bundled embedding model.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.11/Hivemind-0.2.11.zip" type="application/octet-stream" sparkle:edSignature="OW+99VG/JOloLrLHUeeIVhYPyfT0z7o1elihLnw3u1nHeNOs0d1y1JQ3d422TLpFn05LLWL+Jxw+lKxXkqu0BA==" length="15376504"/>
+    </item>
+    <item>
       <title>Version 0.2.10</title>
       <pubDate>Fri, 20 Nov 2026 22:29:30 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
