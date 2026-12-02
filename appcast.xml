@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.13</title>
+      <pubDate>Wed, 02 Dec 2026 13:25:24 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Better reading and easier agent setup.</p><ul><li>Documents: Markdown tables show as real tables; code blocks, quotes and rules are drawn in their own boxes.</li><li>HTML files open rendered, with a Source switch. JavaScript and remote content stay off until you allow them for that page.</li><li>Markdown, text and HTML documents share one header, with every action grouped next to the title.</li><li>Server and Help start with a prompt you can paste into any agent so it adds Hivemind itself, plus GitHub Copilot setup.</li><li>New MCP tool get_doc_guidelines: agents learn how the team writes docs and tickets, and can check a project against it (they ask you before converting anything, on a new branch).</li><li>The window opens as tall as the screen, the Logs sidebar starts closed, and the loading spinner is centered.</li><li>The New button has proper spacing.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.13/Hivemind-0.2.13.zip" type="application/octet-stream" sparkle:edSignature="8kq/d+vZ0lfT8cjIxytpdNHePl5QkqGD1GqKBh4ek17H8foO/r2JsN0AD+hiVLlPjIPLM7vXsgEIA22KXP70CQ==" length="15841412"/>
+    </item>
+    <item>
       <title>Version 0.2.12</title>
       <pubDate>Wed, 02 Dec 2026 12:59:29 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
