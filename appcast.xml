@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.15</title>
+      <pubDate>Wed, 02 Dec 2026 19:55:40 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Meeting transcripts, a command palette, faster agent writes, and safer agent access.</p><ul><li>Import a Teams meeting transcript (.vtt or .docx from the meeting recap): File -&gt; Import Meeting Transcript..., or drop the file on Documents. It becomes a meeting document with attendees, length and the conversation by speaker.</li><li>Press ⌘K to jump to any document, ticket, screen or action.</li><li>Agents must say which project they write to when several projects are open, so a note can no longer land in another team&#x27;s repository. Settings -&gt; Server -&gt; Agent Access lets agents only read a project.</li><li>Agent writes return about ten times faster; search catches up a moment later.</li><li>Agents can change one section of a document instead of sending all of it, and front matter they send is merged instead of duplicated.</li><li>Search ranks tickets and runbooks a little above daily logs.</li><li>The Server screen shows two blocks: a one-time setup prompt and a short instruction for your agent&#x27;s permanent instructions.</li><li>The merge editor shows both sides of an undecided change between conflict markers instead of keeping only yours.</li><li>Secondary buttons are no longer filled with the accent color, code and paths show in a real monospaced font, and themes no longer mix in system blue.</li><li>Document titles stay visible in narrow windows, and opening Logs in a narrow window hides the sidebar instead of pushing it off screen.</li><li>The editor&#x27;s Split and Preview modes show tables, checklists and links like the viewer.</li><li>With All Projects selected, Documents shows every project&#x27;s folders; Tickets can sort folders in any project.</li><li>Heading shortcuts in the editor are now ⌥⌘1 to ⌥⌘3 (⌘1 to ⌘8 switch screens).</li><li>Tool folders such as .autopilot and Xcode project bundles are no longer indexed.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.15/Hivemind-0.2.15.zip" type="application/octet-stream" sparkle:edSignature="MD60xNHxYwWOHvsZFFpTsf9YfyIGZhR2uH7poW156wZ3hXRBzGlGhsKa+wllF1LDAt3zD4i0moHKap4MSIs4Dg==" length="16097518"/>
+    </item>
+    <item>
       <title>Version 0.2.14</title>
       <pubDate>Wed, 02 Dec 2026 14:30:45 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
