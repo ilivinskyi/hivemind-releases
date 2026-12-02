@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.14</title>
+      <pubDate>Wed, 02 Dec 2026 14:30:45 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.2.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes from a full test run.</p><ul><li>Links in documents open what they point at: code in Hivemind, images, PDFs and media in their usual app. Anything else is only shown in Finder, and a missing file says so.</li><li>Dragging a document to another folder keeps its own links and images working.</li><li>An image at the start of a paragraph stays in its place, and images with spaces in their path show.</li><li>The Journal opens at once on a revisit, and several changes to one file in a row are one row with a count.</li><li>The sidebar footer says &quot;commits to push&quot; and &quot;commits to pull&quot;, next to Push, which counts changed files.</li><li>Hide a folder for the whole team by listing it in the project&#x27;s .hivemind/hidden file.</li><li>The server refuses request bodies over 2 MB (uploads keep their own limit) and refuses requests from other websites on every route.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.14/Hivemind-0.2.14.zip" type="application/octet-stream" sparkle:edSignature="//ik+WIO1rITlXLhc1BBHV10j8mb9Afx3Ep1N+VHzDqFFuGOyFgAcvQ9AZHUEwlWwZmZGlp0VvPERRJEwvulAQ==" length="15877724"/>
+    </item>
+    <item>
       <title>Version 0.2.13</title>
       <pubDate>Wed, 02 Dec 2026 13:25:24 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
