@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.12</title>
+      <pubDate>Wed, 02 Dec 2026 12:59:29 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.2.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bug fixes and polish.</p><ul><li>Journal: a Changes tab with every file added, changed, renamed or deleted in the open projects, filtered by project and file type, with Load Older History.</li><li>Activity shows document changes only; code changes are in the Journal.</li><li>Documents: find in document (⌘F), a trash button, delete a folder with or without its files, hide folders from Hivemind, dimmed links to documents that do not exist yet.</li><li>Sidebar: whole-row drag and drop, project colors, faster with large trees.</li><li>To-Do shows who added each item and edits in place.</li><li>Dictation has a microphone menu and a level meter.</li><li>New Logs sidebar (⌥⌘L, View -&gt; Show Logs) with live MCP calls.</li><li>Push Review shows the selected file&#x27;s diff; readable trash and unsaved-changes dialogs.</li><li>Long documents no longer wrap in a narrow column or lose their last lines.</li><li>New welcome tour pictures.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.12/Hivemind-0.2.12.zip" type="application/octet-stream" sparkle:edSignature="7dcaapfF5W0R9iD14K+VD8lS8FgpeksfcFOWTUdkp2n2HB32IwExh7UVPFs1b+Z6k+SMbg0yOXwC+0DT7v7IAg==" length="15738000"/>
+    </item>
+    <item>
       <title>Version 0.2.11</title>
       <pubDate>Tue, 01 Dec 2026 18:35:08 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
