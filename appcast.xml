@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.20</title>
+      <pubDate>Thu, 03 Dec 2026 15:41:21 GMT</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.2.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Meeting summaries, written on your Mac.</p><ul><li>When you stop a recording, Apple&#x27;s on-device model writes a short summary, the decisions and the action items (as checkboxes). They are saved at the top of the meeting note; nothing leaves your Mac.</li><li>If you kept the automatic title (&quot;Meeting 15:21&quot;, &quot;Teams call - 14:30&quot;), Hivemind proposes a real one. Voice notes get a proposed title too.</li><li>You can edit or clear the summary in the save dialog before saving.</li><li>Meeting notes now show the summary first, with the full transcript folded underneath: open &quot;Transcript&quot; to read every line.</li></ul><p>Needs Apple Intelligence turned on in System Settings; without it, meetings save as before.</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.20/Hivemind-0.2.20.zip" type="application/octet-stream" sparkle:edSignature="3eABfhFsW6STORBMcog6tLf4h40R4i+0WDkxDahpetaEayHrI7+G2BI9hjfWgQJ4Lq67NL/KTUsJSfj+5rKvDw==" length="24636242"/>
+    </item>
+    <item>
       <title>Version 0.2.19</title>
       <pubDate>Thu, 03 Dec 2026 15:33:56 GMT</pubDate>
       <sparkle:version>21</sparkle:version>
