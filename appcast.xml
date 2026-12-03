@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.26</title>
+      <pubDate>Thu, 03 Dec 2026 16:19:25 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.2.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes from testing.</p><ul><li>The call panel&#x27;s Record and Not Now buttons no longer look disabled.</li><li>Help and Server FAQ: click anywhere on a question to open it; the answer appears once it has opened.</li><li>Journal -&gt; Changes no longer lists files inside Xcode projects and hidden folders.</li><li>Command Palette: a clear button, key hints, and VoiceOver can open results.</li><li>Doc Health finds reworded duplicate sections again with the Qwen3 search model, and excerpts no longer show stray ** marks.</li><li>Importing a meeting transcript uses the same project and folder menus as recordings.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.26/Hivemind-0.2.26.zip" type="application/octet-stream" sparkle:edSignature="fdkM8U2U/MQbNiQFfbGKARnnTuBh2DOACgtxWYhJzgQWeqfGtgRHgxgsoER839qOAPcb87yeoIcdykOrrvjbBw==" length="24838727"/>
+    </item>
+    <item>
       <title>Version 0.2.25</title>
       <pubDate>Thu, 03 Dec 2026 16:10:02 GMT</pubDate>
       <sparkle:version>27</sparkle:version>
