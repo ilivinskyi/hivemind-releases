@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.28</title>
+      <pubDate>Thu, 03 Dec 2026 19:39:34 GMT</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>0.2.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The call panel no longer stays forever.</p><ul><li>The floating &quot;call detected&quot; panel closes itself after 30 seconds, or after a minute for the &quot;call ended&quot; question. It stays open while the pointer is on it.</li><li>The banner in the main window and the blue menu bar dot stay while the call is offered, so you can still record it.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.28/Hivemind-0.2.28.zip" type="application/octet-stream" sparkle:edSignature="4npKh+O2fd2Ymx7cNKEM95oMxoZfmnQWmZzevT+1zGrqesSRY7TJGuNttuEGCauU66hYuAaVeWgb6mVTLbzuBg==" length="24844672"/>
+    </item>
+    <item>
       <title>Version 0.2.27</title>
       <pubDate>Thu, 03 Dec 2026 16:27:04 GMT</pubDate>
       <sparkle:version>29</sparkle:version>
