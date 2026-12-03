@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.23</title>
+      <pubDate>Thu, 03 Dec 2026 15:59:55 GMT</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.2.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Call prompts you cannot miss.</p><ul><li>When a Teams, Slack or Zoom call starts, a small panel appears in the top-right corner of every desktop: Record or Not Now. It works even with notifications turned off, and goes away when the call ends.</li><li>The Dock icon bounces once and the menu bar dot turns blue while a call is offered.</li><li>When a recorded call ends, the same panel offers Stop &amp; Save.</li><li>Settings -&gt; Models shows whether Hivemind&#x27;s notifications are on.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.23/Hivemind-0.2.23.zip" type="application/octet-stream" sparkle:edSignature="lH1IIIN4qhAV77k6j7z/eZUYgosgoj4pGJ5YGl26i8/hg5zmOX3qntLPzV2GGyIKlJ1yLDEoAQvMwxllozFcAA==" length="24657133"/>
+    </item>
+    <item>
       <title>Version 0.2.22</title>
       <pubDate>Thu, 03 Dec 2026 15:52:52 GMT</pubDate>
       <sparkle:version>24</sparkle:version>
