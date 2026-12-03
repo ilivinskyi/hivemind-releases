@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.18</title>
+      <pubDate>Thu, 03 Dec 2026 15:06:37 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.2.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Meeting recording, easier to start and to find.</p><ul><li>Record button in the toolbar and a new Meetings screen in the sidebar with your saved meetings and voice notes.</li><li>Recording no longer starts the moment the window opens: check the title, project, folder and microphone, then press Start Recording.</li><li>Choose &quot;Call on this Mac&quot; or &quot;People in the room&quot;. In the room, everyone shares one speaker name that you can change when saving.</li><li>Voice notes are back: speak a note, Hivemind writes it down and deletes the audio (Option-Command-R).</li><li>Pick the project (or create a new one) and the folder from a menu; each project remembers where its meetings go.</li><li>A short guide before your first recording covers permissions and letting people know you are recording.</li><li>A detected call is also offered in the main window, not only as a notification.</li><li>Clearer speaker names in the save dialog (&quot;People on the call&quot;), readable sidebar icons, and a faster recording window and Settings.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.18/Hivemind-0.2.18.zip" type="application/octet-stream" sparkle:edSignature="kvwBmN25oIXFHR2c4WfruI9uGV2pXQhJhqVjD4aZNsfjkdASkNdm1ebkzajWtMbh5X6PdhD0R888wr5QoyqaCw==" length="24586620"/>
+    </item>
+    <item>
       <title>Version 0.2.17</title>
       <pubDate>Thu, 03 Dec 2026 11:53:53 GMT</pubDate>
       <sparkle:version>19</sparkle:version>
