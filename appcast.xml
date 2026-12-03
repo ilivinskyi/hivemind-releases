@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.29</title>
+      <pubDate>Thu, 03 Dec 2026 19:45:06 GMT</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.2.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Interface polish.</p><ul><li>Menus, buttons and placeholders use the same ellipsis character as macOS (&quot;Record Meeting…&quot;), instead of three dots.</li><li>No more window tab bar: Hivemind has one main window.</li><li>The path under a document&#x27;s title now has a tooltip with the full path and a Copy Path menu.</li><li>The New Folder dialog on a folder page can&#x27;t create an empty name, opens the new folder and confirms it.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.29/Hivemind-0.2.29.zip" type="application/octet-stream" sparkle:edSignature="jJt+UDISXDR1a3ypM7eW0TiW1raF8isl8+LqPi0uq++3tacn3NPVj5KxXOewwjqM6v+ngEU/llNWYogY6B9ODg==" length="24845763"/>
+    </item>
+    <item>
       <title>Version 0.2.28</title>
       <pubDate>Thu, 03 Dec 2026 19:39:34 GMT</pubDate>
       <sparkle:version>30</sparkle:version>
