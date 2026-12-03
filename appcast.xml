@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.19</title>
+      <pubDate>Thu, 03 Dec 2026 15:33:56 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.2.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Small fixes to meeting recording.</p><ul><li>New recordings default to the project you saved your last meeting in.</li><li>The voice note window is shorter.</li><li>Clearer first-run guide text about speaker names on calls and in the room.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.19/Hivemind-0.2.19.zip" type="application/octet-stream" sparkle:edSignature="JEJZ4KGCll3xuoOcbEx6Sb1tnEzl14KFfb7t9Am7Rl7SUb1FP5+hbIudXdyZn8EitxBCVMowDxNPNfWURn0FCA==" length="24590141"/>
+    </item>
+    <item>
       <title>Version 0.2.18</title>
       <pubDate>Thu, 03 Dec 2026 15:06:37 GMT</pubDate>
       <sparkle:version>20</sparkle:version>
