@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.16</title>
+      <pubDate>Thu, 03 Dec 2026 10:13:44 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.2.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Safer agent writes and fixes from the 0.2.15 test run.</p><ul><li>Agents can no longer report doc issues or save attachments in a project that is read-only for agents, and an issue about a document without a project name is refused instead of landing in the first project.</li><li>Settings -&gt; Server -&gt; Agent Write Access: a project switched off is read-only for agents. The change applies at once, without restarting the server.</li><li>A path such as docs/guide.md stays in the project the agent names, even when another open project is called docs.</li><li>⌘K finds documents by their title and tags, not only by file name.</li><li>Menus, pickers and buttons are readable on dark themes (Forest, AMOLED), including Settings, the meeting import sheet and the editor toolbar.</li><li>Xcode project bundles and dot folders no longer show in the sidebar.</li><li>Meeting import keeps spoken #words as text instead of turning them into tags.</li><li>Sync, Push and meeting import act on the project of the document you are viewing.</li><li>Doc Health excerpts no longer show table pipes, and its links match the caption size.</li><li>The visual editor keeps inline code at heading size, missing-link chips keep their capitals, and the Port field accepts only 1024-65535.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.16/Hivemind-0.2.16.zip" type="application/octet-stream" sparkle:edSignature="qqKJAsk5tfh/+PDzhxImoUb+SyU32HH0pEWb3PKHByNMZQa+qOl6JVt6oOnFDuVSoMi3OC67BDHOKdhUSSH2BA==" length="16146063"/>
+    </item>
+    <item>
       <title>Version 0.2.15</title>
       <pubDate>Wed, 02 Dec 2026 19:55:40 GMT</pubDate>
       <sparkle:version>17</sparkle:version>
