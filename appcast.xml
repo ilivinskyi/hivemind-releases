@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.17</title>
+      <pubDate>Thu, 03 Dec 2026 11:53:53 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.2.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Record meetings on this Mac: your microphone and the call audio on two tracks, live transcript, your own notes beside it, and a Markdown meeting note when you save (File -&gt; Record Meeting, Shift+Cmd+R). No bot joins the call and audio never goes into Git.</li><li>Hivemind notices Teams, Slack, Zoom, and other calls when they start and offers to record them, then offers Stop &amp; Save when the call ends. It never records without your click; turn it off in Settings -&gt; Models -&gt; Meeting recording.</li><li>Better search with the Qwen3 embedding model on the GPU: download it once in Settings -&gt; Models (search keeps working on the current model until then).</li><li>Asks before quitting while the server is on, and can open at login.</li><li>Explains when Git is missing and what to do when a Git sign-in fails.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.17/Hivemind-0.2.17.zip" type="application/octet-stream" sparkle:edSignature="6uv+oxr4RhsZEGE9KXNNZjOBQ4paBsIKB7SxM+gmAGlLuC9czzpLx4ZjsD4cqLaKiDe0NK5rQGesVatZtevABg==" length="24464016"/>
+    </item>
+    <item>
       <title>Version 0.2.16</title>
       <pubDate>Thu, 03 Dec 2026 10:13:44 GMT</pubDate>
       <sparkle:version>18</sparkle:version>
