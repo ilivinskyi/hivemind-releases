@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.2.25</title>
+      <pubDate>Thu, 03 Dec 2026 16:10:02 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.2.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>One prompt per call.</p><ul><li>A detected call now shows only the floating panel in the top-right corner, no longer also a macOS notification.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.2.25/Hivemind-0.2.25.zip" type="application/octet-stream" sparkle:edSignature="6zxP/2Gv8CCZCwafyCtdEHHIZdj2ZfWhPa89k1dOOIO93WkkJRsULwP7vbV6gk8e7lnyHe9253IZmhgL10SYCg==" length="24831058"/>
+    </item>
+    <item>
       <title>Version 0.2.24</title>
       <pubDate>Thu, 03 Dec 2026 16:04:11 GMT</pubDate>
       <sparkle:version>26</sparkle:version>
