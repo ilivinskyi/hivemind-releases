@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Thu, 03 Dec 2026 21:04:26 GMT</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Agents can now save meeting transcripts and link them to tickets: new MCP tools `import_meeting` (returns suggested tickets) and `link_meeting`.</p><p>Doc Health has a new Stale Tickets section (in progress for 14+ days, or done without an Outcome).</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.3.0/Hivemind-0.3.0.zip" type="application/octet-stream" sparkle:edSignature="93c5fj3PzGlzHFXXT+tCevhpZA6QfiGO7lDA5+5kWvI3tqjWtJpfXmaUEc1tycpX4+JG7CUtRMZjz4qi9kBjDQ==" length="24826648"/>
+    </item>
+    <item>
       <title>Version 0.2.29</title>
       <pubDate>Thu, 03 Dec 2026 19:45:06 GMT</pubDate>
       <sparkle:version>31</sparkle:version>
