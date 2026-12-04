@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.3.1</title>
+      <pubDate>Fri, 04 Dec 2026 10:07:22 GMT</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Meetings: ticket suggestions and a summary option when importing a transcript, speaker and time on transcript search hits, import_meeting and link_meeting over REST, linked meetings on get_ticket. Documents: outline of headings (Option-Command-O), hivemind:// links and Copy Link, ticket or to-do from selected text. Search: filters for kind, place, modified since and tag, plus a type filter for agents. Spotlight lists documents, tickets and meetings (Settings, General, can be turned off).</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.3.1/Hivemind-0.3.1.zip" type="application/octet-stream" sparkle:edSignature="V8LCEU/57cXNIGv+LU99G4sjcnqFcyeUhZZjJlvQiLSbCQJC3ouWyD5mhkK+rbt+okrh7llYML0DnLF63sBYBg==" length="25001761"/>
+    </item>
+    <item>
       <title>Version 0.3.0</title>
       <pubDate>Thu, 03 Dec 2026 21:04:26 GMT</pubDate>
       <sparkle:version>32</sparkle:version>
