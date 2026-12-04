@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.3.2</title>
+      <pubDate>Fri, 04 Dec 2026 10:34:01 GMT</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The outline of headings also shows over the editor&#x27;s Preview and Split. Right-click a document for Copy Link to Document and Copy Link to Heading. Settings, Meeting recording has Share with team, which commits the meetings folder so everyone on the project saves meetings in the same place.</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.3.2/Hivemind-0.3.2.zip" type="application/octet-stream" sparkle:edSignature="B+FykAbWUqfB91Uj7FGhKduvsHTOfWEJVpivYzmrvXEBRiJEOVBAQLuk1/w5VoGArYIWvknyw9kxRnVPw5gKBA==" length="25018421"/>
+    </item>
+    <item>
       <title>Version 0.3.1</title>
       <pubDate>Fri, 04 Dec 2026 10:07:22 GMT</pubDate>
       <sparkle:version>33</sparkle:version>
