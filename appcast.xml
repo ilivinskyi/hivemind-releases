@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.4.0</title>
+      <pubDate>Fri, 04 Dec 2026 13:24:14 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Agents get more from your documents. get_note reads a document in layers (summary, outline, one section, with a token budget). list_projects shows the projects and groups your READMEs declare, get_project_context hands an agent the rules and summaries for the project it works in, and project_index lists every document. Documents with type prompt become prompts in the agent&#x27;s slash menu. Doc Health has a new Document Quality section (missing summaries, missing sections, oversized AGENTS.md, long documents, links to missing documents) and can draft a summary on this Mac.</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.4.0/Hivemind-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="I8Ts/gmgupUx15sBAQPb+BZEdrBDwuFDlW0M7g1dWmiNFaON4fOhQIZGE0xTeVyhfTJi/wWK45QEBx4dCviHAQ==" length="25188705"/>
+    </item>
+    <item>
       <title>Version 0.3.2</title>
       <pubDate>Fri, 04 Dec 2026 10:34:01 GMT</pubDate>
       <sparkle:version>34</sparkle:version>
