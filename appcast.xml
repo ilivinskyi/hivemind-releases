@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.5.1</title>
+      <pubDate>Mon, 07 Dec 2026 11:22:51 GMT</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fix: the Save Meeting sheet no longer gets cut off at the top and bottom on smaller screens; it scrolls and keeps the Save and Discard buttons in view.</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.5.1/Hivemind-0.5.1.zip" type="application/octet-stream" sparkle:edSignature="xvVhq0StSv4pNdribF6VMVA0diEFVOIwFCCQCfyaLqfRFQkHzvNdbHnB7VLzqZOLG5dU1zHCCiysE1RQ8OQ9Cw==" length="25165197"/>
+    </item>
+    <item>
       <title>Version 0.5.0</title>
       <pubDate>Mon, 07 Dec 2026 11:11:06 GMT</pubDate>
       <sparkle:version>36</sparkle:version>
