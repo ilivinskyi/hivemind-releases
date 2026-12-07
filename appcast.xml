@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.6.0</title>
+      <pubDate>Mon, 07 Dec 2026 12:24:57 GMT</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Summarize now keeps your edits to the old summary and merges them with what the transcript says. The Summarize / Update Summary button moved to the top row of a meeting, with a purple to blue gradient chosen for each theme. Includes the Save Meeting sheet scrolling fix.</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.6.0/Hivemind-0.6.0.zip" type="application/octet-stream" sparkle:edSignature="YohTu0lr13cJ7hNiUDZk3AodtIAsV8jIVqrIRRd8aZFFaE+OMeOFiaH+z/680ztU+UXZnILixkrEStyqqjxGCw==" length="25182502"/>
+    </item>
+    <item>
       <title>Version 0.5.1</title>
       <pubDate>Mon, 07 Dec 2026 11:22:51 GMT</pubDate>
       <sparkle:version>37</sparkle:version>
