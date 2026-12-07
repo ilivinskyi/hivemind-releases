@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.9.1</title>
+      <pubDate>Mon, 07 Dec 2026 22:30:39 GMT</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New</p><ul><li>Chat with your docs: ask questions about your documents in a chat, with sources you can open, on the model that runs on your Mac. A quick-ask shortcut opens a small prompt anywhere.</li><li>Code mapping: documents can point at code files and symbols; Doc Health shows references that are broken or out of date, with Mark Verified. Documents show the code they mention, and code files show which documents mention them. Agents get three new tools: file_outline, find_symbol and doc_code_refs.</li><li>Progress panel: one place in the right sidebar for downloads, transcription, summaries, recording and indexing.</li><li>Saved meetings can be transcribed again with Whisper in the background, only when the Mac is idle and never during a recording or call. You choose when to start it.</li><li>Models: a larger model is offered, never switched to by itself; the smaller one stays as a fallback and can be removed after the switch works.</li></ul><p>Safer</p><ul><li>The server no longer listens on the local network. It accepts connections from this Mac only.</li><li>Document text that agents receive over MCP is marked as untrusted data, and the chat treats found passages the same way.</li></ul><p>Fixes</p><ul><li>Smoother scrolling in Documents.</li><li>Hovering the outline in a document shows a pointer; inline code no longer clips at the left edge.</li><li>Hivemind asks before opening a link in your browser.</li><li>The record button is red.</li><li>Cleaner menu bar menu and permission rows for recording; the right sidebar tabs stay still.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.9.1/Hivemind-0.9.1.zip" type="application/octet-stream" sparkle:edSignature="b4IO6PBnX2D3P2RrlsFHeDG35YZmC3s6rSbzCo4MC4MC2XtYUZHukRxuqQY+W4BPisH768WFUEnCOvqkU+BSCw==" length="28135079"/>
+    </item>
+    <item>
       <title>Version 0.8.0</title>
       <pubDate>Mon, 07 Dec 2026 18:42:51 GMT</pubDate>
       <sparkle:version>40</sparkle:version>
