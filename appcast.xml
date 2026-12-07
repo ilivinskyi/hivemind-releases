@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.8.0</title>
+      <pubDate>Mon, 07 Dec 2026 18:42:51 GMT</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Recording and meetings</p><ul><li>A small floating window for the recording: pause, mute, folder and Add attendees stay at hand, and it can sit in the sidebar instead (Settings).</li><li>Transcripts are split into readable paragraphs for each speaker turn.</li><li>On Teams calls Hivemind can name who said what, read from the call window (optional, needs the Accessibility permission).</li><li>Meetings can be shared from the note: summary, notes or transcript, as text or a Markdown file.</li><li>Recording stops within seconds of the Teams window closing, with a prompt, or by itself if you choose.</li><li>Summaries handle long meetings better, and the summary prompts are more specific.</li><li>Hivemind now hands the speech recognizer hundreds of product and technology names (GraphQL, Jira, MongoDB and more) to listen for.</li></ul><p>Models</p><ul><li>Optional downloads in Settings, Models: a better live speech engine (Whisper) and a larger summary model. Nothing downloads unless you press Download.</li></ul><p>Projects and agents</p><ul><li>Local-only folders: folders that Git ignores stay searchable and available to your agents over MCP.</li><li>Links to documents that do not exist no longer create them when clicked.</li></ul><p>Privacy</p><ul><li>Strict offline mode turns off every outgoing connection of the app. docs/privacy-and-network.md lists them all.</li></ul><p>Welcome tour and fixes</p><ul><li>The welcome tour has a permissions step with live status and manual steps.</li><li>Fixed a freeze on documents with hundreds of backlinks, the recording window opening off-screen, misaligned search fields and extra submenus in search filters.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.8.0/Hivemind-0.8.0.zip" type="application/octet-stream" sparkle:edSignature="0Yhwpzf04yiKe2W2sCXuJELaG6+neucVB6JsX+WYRf5IU+aFpf5cWbFLLNUO8hxBhm3oHa4CLcBTIP5nbR2uAQ==" length="27694300"/>
+    </item>
+    <item>
       <title>Version 0.7.0</title>
       <pubDate>Mon, 07 Dec 2026 13:17:04 GMT</pubDate>
       <sparkle:version>39</sparkle:version>
