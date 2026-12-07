@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.5.0</title>
+      <pubDate>Mon, 07 Dec 2026 11:11:06 GMT</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Recognition vocabulary: your glossary plus project titles and tags guide dictation and meeting transcription. Find and replace in the editor and before saving a meeting. Summarize and Update Summary button on saved meetings. New app icon.</p>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.5.0/Hivemind-0.5.0.zip" type="application/octet-stream" sparkle:edSignature="vShlkL9wu8bkDscDXasB9EBj0YHlPYGfzkaa17UCQ7oE/MUUSykOSxHFzZvwmgsyshnxI+Aky5UQ+fIi9pIwAw==" length="25157809"/>
+    </item>
+    <item>
       <title>Version 0.4.0</title>
       <pubDate>Fri, 04 Dec 2026 13:24:14 GMT</pubDate>
       <sparkle:version>35</sparkle:version>
