@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.9.6</title>
+      <pubDate>Wed, 09 Dec 2026 14:18:38 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes slow meeting recording.</p><ul><li>The live transcript now always uses Apple&#x27;s speech engine, so captions keep up during the meeting, recording starts at once and Stop no longer waits for a backlog.</li><li>With Whisper chosen and Transcript quality set to Best, the saved meeting is transcribed again in the background after you save it, when the Mac is idle. The text is replaced when it is done, and the recording is deleted afterwards unless you keep meeting audio.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.9.6/Hivemind-0.9.6.zip" type="application/octet-stream" sparkle:edSignature="tx5PcrOtSgeCz1nqe6RmOWPeI2yo/aClx+afI2EDzq8ga8IwjM1ca6HqYIvl7IcrL31+qEuidoHS121G2vPkAA==" length="28937703"/>
+    </item>
+    <item>
       <title>Version 0.9.5</title>
       <pubDate>Wed, 09 Dec 2026 12:58:02 GMT</pubDate>
       <sparkle:version>44</sparkle:version>
