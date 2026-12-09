@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.9.4</title>
+      <pubDate>Wed, 09 Dec 2026 10:29:11 GMT</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hivemind 0.9.4 is a fix and polish release on top of 0.9.2. It also contains everything planned for 0.9.3, which was not released on its own.</p><ul><li>Settings are safer. One unreadable or unknown value in settings.json no longer resets everything, and a file that cannot be read is copied to a backup before it is overwritten. The semantic search cutoff now follows the saved search model.</li><li>A document that is open in the editor updates after a sync, or shows a banner that saving will merge when you have unsaved changes.</li><li>Links and windows: hivemind:// links no longer open extra windows, a link to a missing document says so and stays on the page, the command palette runs the selected item on Return, and the window can be reopened from the Help and File menus. The View menu now lists every screen with its shortcut.</li><li>Tickets can be folders that hold their documents, with rename and archive. The Documents tree refuses to split a ticket folder from its main file.</li><li>Doc Health has a review queue with review dates and owners, a reason when code changed but a document did not, and an advisory scan for possible contradictions between documents.</li><li>Code mapping follows file moves and renames, handles more Java, shows its coverage, stops a file that takes too long to parse, and stays current after Markdown-only commits.</li><li>A deadlock in the Git runner that could freeze work under heavy load is fixed. Search is faster on large vaults.</li><li>finish_ticket can read the changes of a Git worktree you name with repo_path.</li><li>Small fixes: Logs sidebar rows, the tour pages (scroll cue, accessibility labels, sharper previews), chat source numbers, meeting titles from the index, plural wording.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.9.4/Hivemind-0.9.4.zip" type="application/octet-stream" sparkle:edSignature="MAQ74pY1r94AaEBASZG/jDAq09CCiiWVtsVl+bSLXLqyebZXNo+fLWXZhuArAhLm+1vVcsnBhnvgwO49+Z3UDg==" length="28917475"/>
+    </item>
+    <item>
       <title>Version 0.9.2</title>
       <pubDate>Wed, 09 Dec 2026 05:01:44 GMT</pubDate>
       <sparkle:version>42</sparkle:version>
