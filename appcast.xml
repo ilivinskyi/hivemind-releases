@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.9.2</title>
+      <pubDate>Wed, 09 Dec 2026 05:01:44 GMT</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hivemind 0.9.2 makes what agents read from Hivemind smaller and adds the first measurement tools for team pilots.</p><ul><li>Search answers over MCP stay within a character budget, merge neighbouring passages of one document and have a short &quot;brief&quot; view. One copy of each answer goes over the wire instead of two.</li><li>Ticket tools have short views and de-duplicated learnings. log_ticket takes several entries in one call. finish_ticket now returns a checklist of documents to update, and a new doc_feedback tool reports which documents helped or misled.</li><li>The Server screen shows how many characters and estimated tokens each tool used in the last 7 days, with an export of a usage report. A collector script in scripts/collector reads agent transcripts and writes aggregate numbers only.</li><li>Code mapping is more reliable: Java, TypeScript and Python fixes found on real repositories, ambiguous symbols are listed, answers say which commit the index is from, and unsupported languages say so instead of returning nothing.</li><li>Chat says which model answered and offers a larger installed model. The welcome tour has new pages for meeting attendee names and for optional models. Nothing downloads without a click.</li><li>Open several folders at once, or all first-level subfolders of a folder, with an undo.</li><li>Two recordings of the same meeting are detected and can be linked as one meeting. A combined summary can be drafted from both.</li><li>The menu bar icon shows its state by shape and has a spoken description. Server failures, remote check failures and error messages are easier to see. Link and accent colors are readable on all themes.</li><li>The window no longer clips the sidebar and the Logs panel when it is made narrow.</li><li>Ticket text returned to agents is now marked as untrusted data.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.9.2/Hivemind-0.9.2.zip" type="application/octet-stream" sparkle:edSignature="tK4nAuzCPFT/OQSP+3SfyLJRRh5EAGalr9dPrnIU+unkQOGuRLfeO9pccE8KVzGGF9nYSYr2/pHywgwD7hEEBA==" length="28588109"/>
+    </item>
+    <item>
       <title>Version 0.9.1</title>
       <pubDate>Mon, 07 Dec 2026 22:30:39 GMT</pubDate>
       <sparkle:version>41</sparkle:version>
