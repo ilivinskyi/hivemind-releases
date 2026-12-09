@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.9.7</title>
+      <pubDate>Wed, 09 Dec 2026 22:23:00 GMT</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hivemind 0.9.7 adds a project home folder, a faster Documents tab and a fix for the call audio permission.</p><ul><li>Project home folder: a repository whose docs/ belongs to another tool (Backstage, MkDocs, Docusaurus) can now be opened without Hivemind writing into it. Choose &quot;Hivemind Folder...&quot; in the project menu, or let an agent ask you through the new set_project_home tool. Tickets, notes, memory, daily notes, links and meetings go into that folder. The choice is saved in .hivemind/home and shared through Git.</li><li>Agents detect the docs layout of a project and ask where Hivemind may write before creating anything.</li><li>A change to .hivemind/home made by a pull, a push or an outside editor now takes effect without restarting the app.</li><li>Documents and the sidebar load much faster with many projects open: Git checks run in parallel, list reads no longer wait for them, reloads are no longer cancelled on every file change, and folder, tag and project filters apply instantly.</li><li>The Markdown preview follows the window width.</li><li>Call audio: the System Audio Recording permission is now requested from the welcome tour, Settings and Start, and the app says when it is off.</li><li>Show Logs moved to Shift-Command-L, and the Logs panel keeps its state per process.</li><li>Go to... no longer lets its hint overlap rows; Doc Health shows a loading message instead of &quot;0 documents&quot;; Review Queue shows each document&#x27;s path.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.9.7/Hivemind-0.9.7.zip" type="application/octet-stream" sparkle:edSignature="jQ4bvNLiQ7HEhZLcj67SPjLFquvIGnR+d5Z0+1/nvpXS9xcyc76rPz0bz5FFtFP7hRK5KuTdCb2KINTMruaZDw==" length="29027689"/>
+    </item>
+    <item>
       <title>Version 0.9.6</title>
       <pubDate>Wed, 09 Dec 2026 14:18:38 GMT</pubDate>
       <sparkle:version>45</sparkle:version>
