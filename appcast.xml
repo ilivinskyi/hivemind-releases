@@ -3,6 +3,15 @@
   <channel>
     <title>Hivemind</title>
     <item>
+      <title>Version 0.9.5</title>
+      <pubDate>Wed, 09 Dec 2026 12:58:02 GMT</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>A new, empty project starts with a Welcome document: what Hivemind is, first steps, and the text that connects an AI agent.</li><li>Documents is now the first screen and the screen the app opens on (Command-1); the Journal moved to Command-2.</li><li>Pushing from main, master, a release branch or the default branch asks first, and a push the server refuses because the branch is protected is explained instead of shown as &quot;Remote unreachable&quot;.</li><li>Make a single file local only, not just a folder: Git ignores that file, the rest of its folder stays shared.</li><li>Usage report export: choose 7, 30 or 90 days, add your name, and share the report from the Share button.</li><li>Accessibility: Reduce Motion is honoured on every screen, and the outline and stop buttons have VoiceOver labels.</li></ul>]]></description>
+      <enclosure url="https://github.com/ilivinskyi/hivemind-releases/releases/download/v0.9.5/Hivemind-0.9.5.zip" type="application/octet-stream" sparkle:edSignature="lhQVwuigXe0usrW9GgwtM7c6QPW91NMaWemw3td5mPDgqSUv1zhZ/Uk0Qn8qOsqdIUOurzh5VQovkyLqemYMBg==" length="28936258"/>
+    </item>
+    <item>
       <title>Version 0.9.4</title>
       <pubDate>Wed, 09 Dec 2026 10:29:11 GMT</pubDate>
       <sparkle:version>43</sparkle:version>
